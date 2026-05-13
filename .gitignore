@@ -1,0 +1,33 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local configuration
+.env
+.env.*
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated project outputs
+results/
+demonstration plots/first_trace_from_coordinates.png
+demonstration plots/second_trace_from_coordinates.png
+demonstration plots/first_trace_overlay.png
+demonstration plots/second_trace_overlay.png
+demonstration plots/calibrated_timeseries.png
+demonstration plots/demonstration_summary.png
